@@ -1,5 +1,5 @@
 import "./Shop.css";
-import { category } from "../../Category";
+import { category } from "../../category";
 import Product from "../../component/product/Product";
 import { dummydata } from "../../dummydata";
 import { useState } from "react";
