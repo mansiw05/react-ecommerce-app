@@ -1,4 +1,4 @@
-import "./Shop.css";
+import "./shop.css";
 import { category } from "../../category";
 import Product from "../../component/product/Product";
 import { dummydata } from "../../dummydata";
